@@ -1,3 +1,4 @@
+<img src="static/Nafsim Noor Workspace Banner.png"/>
 <h1 align="center">Hi 👋, I'm NAFSIM AKTER NOOR</h1>
 <h3 align="center">A passionate frontend developer from Bangladesh</h3>
 
